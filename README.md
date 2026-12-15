@@ -7,7 +7,7 @@
 
 ## Документація
 
-📘 Інтерактивна документація схеми: **https://dbdocs.io/ch11mera/collectible-figures-shop**
+📘 Інтерактивна документація схеми: **https://dbdocs.io/phantasma/collectible-figures-shop**
 
 Документація оновлюється автоматично: після кожного push у гілку `main` зі зміненим `schema.dbml`
 GitHub Actions (`.github/workflows/publish-dbdocs.yml`) перевіряє схему і публікує нову версію на dbdocs.io.

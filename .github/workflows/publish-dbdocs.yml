@@ -16,13 +16,13 @@ jobs:
     steps:
       # 1. Отримуємо код репозиторію
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       # 2. Встановлюємо Node.js (потрібен для dbdocs CLI)
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'
 
       # 3. Встановлюємо dbdocs CLI
       - name: Install dbdocs
