@@ -36,4 +36,4 @@ jobs:
       - name: Build and publish dbdocs
         env:
           DBDOCS_TOKEN: ${{ secrets.DBDOCS_TOKEN }}
-        run: dbdocs build schema.dbml --project "collectible-figures-shop"
+        run: dbdocs build schema.dbml --project "collectible-figures-shop" --public
