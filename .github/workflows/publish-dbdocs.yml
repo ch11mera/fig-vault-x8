@@ -1,0 +1,39 @@
+# Автоматична публікація документації схеми БД на dbdocs.io
+# Запускається при кожному push у гілку main, якщо змінився schema.dbml або сам workflow
+name: Publish DB Docs
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'schema.dbml'
+      - '.github/workflows/publish-dbdocs.yml'
+  workflow_dispatch: # ручний запуск із вкладки Actions
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      # 1. Отримуємо код репозиторію
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # 2. Встановлюємо Node.js (потрібен для dbdocs CLI)
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # 3. Встановлюємо dbdocs CLI
+      - name: Install dbdocs
+        run: npm install -g dbdocs
+
+      # 4. Перевіряємо синтаксис DBML (збірка зупиниться при помилці)
+      - name: Validate schema
+        run: dbdocs validate schema.dbml
+
+      # 5. Публікуємо документацію; токен береться із секрету репозиторію
+      - name: Build and publish dbdocs
+        env:
+          DBDOCS_TOKEN: ${{ secrets.DBDOCS_TOKEN }}
+        run: dbdocs build schema.dbml --project "collectible-figures-shop"
