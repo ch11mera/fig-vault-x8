@@ -18,6 +18,9 @@ GitHub Actions (`.github/workflows/publish-dbdocs.yml`) перевіряє сх�
 |------|-------------|
 | `schema.dbml` | Логічна схема БД (таблиці Users, Categories, Products, Orders, Order_Items) |
 | `.github/workflows/publish-dbdocs.yml` | CI/CD: автоматична публікація документації |
+| `scripts/1_create_schema.sql` | ЛР2: DDL-скрипт створення таблиць (MySQL) |
+| `scripts/2_populate_data.sql` | ЛР2: DML-скрипт наповнення таблиць тестовими даними |
+| `lab_3/` | ЛР3: SQL-запити DML та DQL — окремий файл на кожен запит (`task_01`–`task_19`) і збірні файли `lab_3_DML.sql`, `lab_3_DQL.sql`, `lab_3_DQL_extra.sql` |
 
 ## Схема
 
