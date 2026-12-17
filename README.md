@@ -21,6 +21,7 @@ GitHub Actions (`.github/workflows/publish-dbdocs.yml`) перевіряє сх�
 | `scripts/1_create_schema.sql` | ЛР2: DDL-скрипт створення таблиць (MySQL) |
 | `scripts/2_populate_data.sql` | ЛР2: DML-скрипт наповнення таблиць тестовими даними |
 | `lab_3/` | ЛР3: SQL-запити DML та DQL — окремий файл на кожен запит (`task_01`–`task_19`) і збірні файли `lab_3_DML.sql`, `lab_3_DQL.sql`, `lab_3_DQL_extra.sql` |
+| `lab_4/` | ЛР4: серверні об'єкти — `lab_4_view.sql` (представлення `v_Detailed_Orders`), `lab_4_procedure.sql` (процедура `sp_AddNewProduct`), `lab_4_alter_products.sql` (колонка `updated_at`), `lab_4_trigger.sql` (тригер `trg_Products_BeforeUpdate`) та скрипти перевірки `test_view.sql`, `test_procedure.sql`, `test_trigger.sql` |
 
 ## Схема
 
