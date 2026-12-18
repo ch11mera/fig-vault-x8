@@ -23,6 +23,7 @@ GitHub Actions (`.github/workflows/publish-dbdocs.yml`) перевіряє сх�
 | `lab_3/` | ЛР3: SQL-запити DML та DQL — окремий файл на кожен запит (`task_01`–`task_19`) і збірні файли `lab_3_DML.sql`, `lab_3_DQL.sql`, `lab_3_DQL_extra.sql` |
 | `lab_4/` | ЛР4: серверні об'єкти — `lab_4_view.sql` (представлення `v_Detailed_Orders`), `lab_4_procedure.sql` (процедура `sp_AddNewProduct`), `lab_4_alter_products.sql` (колонка `updated_at`), `lab_4_trigger.sql` (тригер `trg_Products_BeforeUpdate`) та скрипти перевірки `test_view.sql`, `test_procedure.sql`, `test_trigger.sql` |
 | `lab_5/` | ЛР5: транзакції та індекси — `1_transaction_commit.sql`, `2_transaction_rollback.sql`, `3_create_index.sql`, бізнес-транзакція `lab_5_complex_transaction.sql` (+ перевірка), `lab_5_explain_index.sql` та аналіз планів `4_explain_analysis.md` |
+| `lab_6/` | ЛР6: DCL та SQL/JSON — `lab_6_basic_dcl.sql`, `lab_6_basic_json.sql`, політика мінімальних привілеїв `lab_6_security.sql` (+ тест `lab_6_security_test.sql`), вкладений JSON `lab_6_complex_json.sql` |
 
 ## Схема
 
